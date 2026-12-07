@@ -5,11 +5,24 @@
     },
     "hyperframes": {
       "source": { "source": "github", "repo": "heygen-com/hyperframes" }
+    },
+    "wondelai-skills": {
+      "source": { "source": "github", "repo": "wondelai/skills" }
     }
   },
   "enabledPlugins": {
     "superpowers@superpowers-marketplace": true,
-    "hyperframes@hyperframes": true
+    "hyperframes@hyperframes": true,
+    "product-strategy@wondelai-skills": true,
+    "ux-design@wondelai-skills": true,
+    "marketing-cro@wondelai-skills": true,
+    "sales-influence@wondelai-skills": true,
+    "product-innovation@wondelai-skills": true,
+    "strategy-growth@wondelai-skills": true,
+    "team-motivation@wondelai-skills": true,
+    "code-craftsmanship@wondelai-skills": true,
+    "systems-architecture@wondelai-skills": true,
+    "metaskills@wondelai-skills": true
   },
   "enableAllProjectMcpServers": true
 }
