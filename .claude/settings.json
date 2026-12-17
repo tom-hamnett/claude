@@ -1,13 +1,88 @@
 {
   "extraKnownMarketplaces": {
     "superpowers-marketplace": {
-      "source": { "source": "github", "repo": "obra/superpowers-marketplace" }
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers-marketplace"
+      }
     },
     "hyperframes": {
-      "source": { "source": "github", "repo": "heygen-com/hyperframes" }
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes"
+      }
     },
     "wondelai-skills": {
-      "source": { "source": "github", "repo": "wondelai/skills" }
+      "source": {
+        "source": "github",
+        "repo": "wondelai/skills"
+      }
+    },
+    "ui-ux-pro-max-skill": {
+      "source": {
+        "source": "github",
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+      }
+    },
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    },
+    "council-of-high-intelligence": {
+      "source": {
+        "source": "github",
+        "repo": "0xNyk/council-of-high-intelligence"
+      }
+    },
+    "marketingskills": {
+      "source": {
+        "source": "github",
+        "repo": "coreyhaines31/marketingskills"
+      }
+    },
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    },
+    "egm": {
+      "source": {
+        "source": "github",
+        "repo": "google/elephant-goldfish-model"
+      }
+    },
+    "agricidaniel-claude-seo": {
+      "source": {
+        "source": "github",
+        "repo": "AgriciDaniel/claude-seo"
+      }
+    },
+    "gstack": {
+      "source": {
+        "source": "github",
+        "repo": "garrytan/gstack"
+      }
+    },
+    "openai-codex": {
+      "source": {
+        "source": "github",
+        "repo": "openai/codex-plugin-cc"
+      }
+    },
+    "hallmark": {
+      "source": {
+        "source": "github",
+        "repo": "nutlope/hallmark"
+      }
+    },
+    "ootto-content-skills": {
+      "source": {
+        "source": "github",
+        "repo": "Ootto-AI/claude-content-skills"
+      }
     }
   },
   "enabledPlugins": {
@@ -22,7 +97,19 @@
     "team-motivation@wondelai-skills": true,
     "code-craftsmanship@wondelai-skills": true,
     "systems-architecture@wondelai-skills": true,
-    "metaskills@wondelai-skills": true
+    "metaskills@wondelai-skills": true,
+    "ui-ux-pro-max@ui-ux-pro-max-skill": true,
+    "claude-code-setup@claude-plugins-official": true,
+    "mattpocock-skills@claude-plugins-official": true,
+    "council@council-of-high-intelligence": true,
+    "marketing-skills@marketingskills": true,
+    "ponytail@ponytail": true,
+    "egm@egm": true,
+    "claude-seo@agricidaniel-claude-seo": true,
+    "gstack@gstack": true,
+    "codex@openai-codex": true,
+    "hallmark@hallmark": true,
+    "claude-content-skills@ootto-content-skills": true
   },
   "enableAllProjectMcpServers": true
 }
