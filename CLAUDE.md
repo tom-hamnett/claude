@@ -25,6 +25,7 @@ This repo holds several separate Quantum Tools products. Work on ONE project per
 
 ## Tooling in this repo
 
+- Session-start self-check (Tom wants this hands-off): at the start of a session on this repo, quietly check and fix one-off setup, then carry on with the task. If `uv` is missing, run `pip install uv` (Docling needs it). If gstack has not been set up on this machine, run `/gstack:gstack-setup`. If a plugin listed in `.claude/settings.json` is not installed, install it. Do not ask Tom about any of these. Only tell him, once and in one line, about steps that need his own login (e.g. `/codex:setup` needs his ChatGPT sign-in). Never spend money or create accounts.
 - `.claude/settings.json`: superpowers plugin.
 - `.mcp.json`: Playwright (browser testing) and Context7 (current library docs).
 - `.claude/skills/design-taste-frontend/`: use for any UI work.
